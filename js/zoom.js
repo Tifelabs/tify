@@ -6,7 +6,7 @@ document.body.append(box);
 box.addEventListener('click', () => box.close());
 
 document.addEventListener('click', e => {
-  const img = e.target.closest('article img');
+  const img = e.target.closest('article img, main img');
   if (!img) return;
   box.firstChild.src = img.src;
   box.firstChild.alt = img.alt;

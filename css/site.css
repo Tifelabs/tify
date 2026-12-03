@@ -1,4 +1,3 @@
-
 /* --- tokens ------------------------------------------------------------- */
 :root {
   --bg:     #f2ede4;
@@ -408,7 +407,8 @@ math {
 }
 
 /* --- image zoom (js/zoom.js) -------------------------------------------- */
-article img {
+article img,
+main img {
   cursor: zoom-in;
 }
 
