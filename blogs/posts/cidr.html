@@ -1,57 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Understanding subnetting and CIDR in network architecture - Tifelabs">
-    <title>Subnetting and CIDR - Tifelabs</title>
-    <link rel="icon" href="../../assets/images/baby.png">
-    <link rel="stylesheet" href="././">
-    <link rel="stylesheet" href="../css/blog.css">
-    <script src="../js/blog.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Subnetting and CIDR in network design.">
+  <title>Subnetting and CIDR - Tifelabs</title>
+  <link rel="icon" href="/assets/images/baby.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script src="/js/zoom.js" defer></script>
+  <script src="/js/theme.js"></script>
 </head>
+
 <body>
-    <nav>
-        <ul>
-        <li><a href="/index.html">&#120582;</a></li>
-        <li><a href="../index.html" class="active">Writing</a></li>
-        <li><a href="/photography/">Photography</a></li>
-        <li><a href="/resource/">Resources</a></li>
-        </ul>
-    </nav>
 
-    <a href="../" class="back-link">Back to posts</a>
+  <nav>
+    <a href="/">&lambda;</a>
+    <a href="/blogs/" aria-current="page">Writing</a>
+    <a href="/photography/">Photography</a>
+    <a href="/resource/">Resources</a>
+  </nav>
 
-    <article>
-        <h1>Subnetting and CIDR</h1>
-        <div class="post-meta">Posted on May 10, 2023</div>
+  <p class="back"><a href="/blogs/">&larr; Back to posts</a></p>
 
-        <p>In network architecture, two fundamental concepts stand as pillars of efficient network design: subnetting and CIDR (Classless Inter-Domain Routing). These mechanisms form the backbone of modern network segmentation, enabling organizations to architect their digital infrastructure with precision and elegance.</p>
+  <article>
+    <h1>Subnetting and CIDR</h1>
+    <p class="meta">May 10, 2023</p>
 
-        <h2>The Essence of Subnetting</h2>
-        <p>Each subnet operates as its own microcosm, with unique addressing and defined boundaries, yet remains seamlessly integrated into the greater network ecosystem.</p>
+    <p>Subnetting and CIDR (Classless Inter-Domain Routing) are the two ideas
+       behind how networks get split up and addressed.</p>
 
-        <h2>The Refinement of CIDR</h2>
-        <p>CIDR represents the evolution of network addressing, introducing a level of sophistication that transcends traditional classification methods. Through its elegant notation system, CIDR enables precise control over network segmentation, allowing for the efficient allocation of address spaces with remarkable granularity.</p>
+    <h2>Subnetting</h2>
+    <p>Each subnet has its own address range and boundary, but still belongs
+       to the larger network.</p>
 
-        <h2>Math of Network Design</h2>
-        <pre><code>Number of Possible Subnets = 2^(number of subnet bits)
-Number of Hosts per Subnet = 2^(number of host bits) - 2</code></pre>
+    <h2>CIDR</h2>
+    <p>CIDR replaced the old class-based scheme. A prefix length such as
+       <code>/24</code> says how many bits belong to the network, so address
+       space can be handed out in sizes that fit.</p>
 
-        <img src="../blog-images/subnet.png" alt="Subnet diagram">
-        <p style="font-size: 13px; color: #8e8e93; margin-top: -16px;"><em>Image from <a href="https://en.wikipedia.org/w/resources/src/jquery.tablesorter.styles/images/sort_both.svg?0e440">Wiki</a></em></p>
+    <h2>The math</h2>
+    <pre><code>subnets      = 2^(subnet bits)
+hosts/subnet = 2^(host bits) - 2</code></pre>
 
-        <p>Using a network address of 192.168.1.0/24. The "/24" notation explains that 24 bits are dedicated to the network portion, leaving 8 bits for host addressing. This arrangement yields 254 possible host addresses—a numerical dance of binary possibilities, with the first and last addresses reserved for network and broadcast functions respectively.</p>
+    <figure>
+      <img src="/blog-images/subnet.png" width="600" height="400"
+           alt="Subnet diagram" loading="lazy">
+      <figcaption>Diagram from Wikipedia.</figcaption>
+    </figure>
 
-        <blockquote>
-            "In the art of network design, subnetting and CIDR work in concert to create a harmonious balance between efficiency and functionality, much like the interplay of form and function in classical architecture."
-        </blockquote>
+    <p>Take <code>192.168.1.0/24</code>. The <code>/24</code> reserves 24 bits
+       for the network and leaves 8 for hosts. That gives 254 usable
+       addresses: the first is the network address and the last is the
+       broadcast address.</p>
 
-        <p><strong>If there is need for adjustment and Corrections feel free to send me a mail tifelabs[at]gmail[dot]com</strong></p>
+    <p>Corrections welcome: tifelabs[at]gmail[dot]com</p>
 
-        <p>Thanks</p>
+    <p class="end">𓅓— END —𓅓</p>
 
-        <div class="end-marker">𓅓— END —𓅓</div>
-    </article>
+    <p class="back"><a href="/blogs/">&larr; Back to posts</a></p>
+  </article>
+
 </body>
 </html>
