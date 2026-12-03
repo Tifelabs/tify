@@ -1,58 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1"> 
-  <meta name="description" content="Donut Rendering ">
-  <title>Donut Rendering In Blender - Tifelabs</title>
-  <link rel="icon" href="../../assets/images/baby.png">
-  <link rel="stylesheet" href="../css/blog.css">
-  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
-  <script src="../js/blog.js" defer></script>
-  <style>
-    model-viewer {
-      width: 100%;
-      height: 400px;
-      background-color: #1a1a1a;
-    }
-    .render-image {
-      width: 100%;
-      max-width: 600px;
-      display: block;
-      margin: 1.5rem auto;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A donut modeled and rendered in Blender, with an interactive 3D model.">
+  <title>Donut Rendering in Blender - Tifelabs</title>
+  <link rel="icon" href="/assets/images/baby.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+  <script src="/js/zoom.js" defer></script>
+  <script src="/js/theme.js"></script>
 </head>
+
 <body>
+
   <nav>
-    <ul>
-    <li><a href="/index.html">&#120582;</a></li>
-    <li><a href="../index.html" class="active">Writing</a></li>
-    <li><a href="/photography/">Photography</a></li>
-    <li><a href="/resource/">Resources</a></li>
-    </ul>
+    <a href="/">&lambda;</a>
+    <a href="/blogs/" aria-current="page">Writing</a>
+    <a href="/photography/">Photography</a>
+    <a href="/resource/">Resources</a>
   </nav>
-  <a href="../" class="back-link"> Back to posts</a>
+
+  <p class="back"><a href="/blogs/">&larr; Back to posts</a></p>
+
   <article>
-    <h1>Donut Rendering In Blender</h1>
-    <div class="post-meta">Posted on June 12, 2026</div>
+    <h1>Donut Rendering in Blender</h1>
+    <p class="meta">June 12, 2026</p>
 
-    <p>A donut, modeled and rendered in Blender. Below is the final render, followed by an interactive 3D version you can rotate and zoom, drag to look around :) .</p>
+    <p>A donut, modeled and rendered in Blender. Below is the final render,
+       followed by an interactive 3D version you can rotate and zoom. Drag to
+       look around :)</p>
 
-    <img src="../blog-images/donut.png" alt="Rendered donut in Blender" class="render-image">
+    <img src="/blogs/blog-images/donut.png" alt="Rendered donut in Blender"
+         loading="lazy">
 
-<model-viewer
-  src="../blog-images/donut-v2.glb"
-  alt="3D Donut model"
-  camera-controls
-  auto-rotate
-  shadow-intensity="1"
-  environment-image="neutral"
-  exposure="1"
-  ar
-></model-viewer>
+    <model-viewer
+      src="/blogs/blog-images/donut-v2.glb"
+      alt="3D donut model"
+      camera-controls
+      auto-rotate
+      shadow-intensity="1"
+      environment-image="neutral"
+      exposure="1"
+      ar>
+    </model-viewer>
 
-    <div class="end-marker">𓅓— END —𓅓</div>
+    <p class="end">𓅓— END —𓅓</p>
+
+    <p class="back"><a href="/blogs/">&larr; Back to posts</a></p>
   </article>
+
 </body>
 </html>

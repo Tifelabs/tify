@@ -1,74 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Tife Writing">
-<meta property="og:title" content="Tifelabs - Writing">
-<meta property="og:url" content="https://tifelabs.com/blogs/">
-<title>Tifelabs - Writing</title>
-<link rel="icon" href="../assets/images/baby.png">
-<style>
-:root{--bg:#f2ede4;--ink:#1c1917;--muted:#9c9589;--accent:#2d6a4f;--rule:#e0ddd7;--serif:Constantia,'Lucida Bright',Lucidabright,'Lucida Serif',Lucida,'DejaVu Serif','Bitstream Vera Serif','Liberation Serif',Georgia,serif;--mono:ui-monospace,'SF Mono','Cascadia Code','Roboto Mono',Menlo,Consolas,monospace}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font:400 15px/1.6 var(--serif);color:var(--ink);background:var(--bg);max-width:580px;margin:0 auto;padding:80px 24px 96px;opacity:0;animation:fadein .5s ease forwards}
-@keyframes fadein{to{opacity:1}}
-header{margin-bottom:48px}
-.subtitle{font:400 15px/1 var(--serif);color:var(--ink)}
-nav,.blogs{margin-bottom:80px}
-nav{display:flex;gap:32px}
-nav a{font:300 12px/1 var(--mono);color:var(--muted);text-decoration:none;letter-spacing:.03em;transition:color .15s}
-nav a.active,nav a:hover{color:var(--ink)}
-.year-section{margin-bottom:52px}
-.year-header{font:400 10px/1 var(--mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
-.blog-post{display:grid;grid-template-columns:56px 1fr;gap:16px;margin-bottom:14px;padding:2px 0;line-height:1.4;align-items:baseline;content-visibility:auto;contain-intrinsic-size:auto 24px}
-.date{font:300 11px/1 var(--mono);color:var(--muted);letter-spacing:.02em;white-space:nowrap}
-.blog-post a{font:400 14px/1 var(--serif);color:var(--accent);text-decoration-color:rgba(45,106,79,.3);text-underline-offset:2px;transition:text-decoration-color .18s}
-.blog-post a:hover{text-decoration-color:var(--accent)}
-footer{font:12px/2 ui-monospace,Menlo,monospace;color:var(--accent);margin-top:64px}
-footer a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--rule)}
-@media (max-width:600px){body{padding:60px 20px 72px}nav{margin-bottom:60px;gap:24px}.blog-post{grid-template-columns:48px 1fr;gap:12px;margin-bottom:18px}.date{font-size:10px}.blog-post a{font-size:13px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Writing by Tife">
+  <title>Writing - Tifelabs</title>
+  <link rel="icon" href="/assets/images/baby.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script src="/js/theme.js"></script>
 </head>
+
 <body>
-<header><div class="subtitle">Writing</div></header>
-<nav>
-  <a href="../index.html">&#120582;</a>
-  <a href="index.html" class="active">Writing</a>
-  <a href="../photography/">Photography</a>
-  <a href="../resource/">Resources</a>
-</nav>
-<main>
-  <section class="blogs">
-    <div class="year-section">
-      <div class="year-header">2026</div>
-      <div class="blog-post"><span class="date">Nov 12</span><a href="../blogs/posts/hard_times.html">Hard Times</a></div>
-      <div class="blog-post"><span class="date">July 26</span><a href="../blogs/posts/macro_pt1.html">Macro Photography >> Part 1</a></div>
-      <div class="blog-post"><span class="date">June 12</span><a href="../blogs/posts/donut.html">Donut Rendering In Blender</a></div>
-      <div class="blog-post"><span class="date">May 17</span><a href="../blogs/posts/blessed.html">Blessed are the Peacemakers</a></div>
-      <div class="blog-post"><span class="date">May 16</span><a href="../blogs/posts/latex.html">Switching to Latex</a></div>
-    </div>
-    <div class="year-section">
-      <div class="year-header">2025</div>
-      <div class="blog-post"><span class="date">Nov 25</span><a href="../blogs/posts/stack_overflow.html">The Stack Buffer Overflow</a></div>
-    </div>
-    <div class="year-section">
-      <div class="year-header">2024</div>
-      <div class="blog-post"><span class="date">Dec 20</span><a href="../blogs/posts/setup.html">Things I Use</a></div>
-      <div class="blog-post"><span class="date">Oct 19</span><a href="../blogs/posts/nice.html">Do Something Nice</a></div>
-    </div>
-    <div class="year-section">
-      <div class="year-header">2023</div>
-      <div class="blog-post"><span class="date">May 10</span><a href="../blogs/posts/cidr.html">Subnetting and CIDR</a></div>
-    </div>
-  </section>
+
+  <nav>
+    <a href="/">&lambda;</a>
+    <a href="/blogs/" aria-current="page">Writing</a>
+    <a href="/photography/">Photography</a>
+    <a href="/resource/">Resources</a>
+  </nav>
+
+  <h1>Writing</h1>
+
+  <h2 class="year">2026</h2>
+  <ul class="posts">
+    <li><time datetime="2026-11-12">Nov 12</time> <a href="/blogs/posts/hard_times.html">Hard Times</a></li>
+    <li><time datetime="2026-07-26">Jul 26</time> <a href="/blogs/posts/macro_pt1.html">Macro Photography, Part 1</a></li>
+    <li><time datetime="2026-06-12">Jun 12</time> <a href="/blogs/posts/donut.html">Donut Rendering in Blender</a></li>
+    <li><time datetime="2026-05-17">May 17</time> <a href="/blogs/posts/blessed.html">Blessed are the Peacemakers</a></li>
+    <li><time datetime="2026-05-16">May 16</time> <a href="/blogs/posts/latex.html">Switching to LaTeX</a></li>
+  </ul>
+
+  <h2 class="year">2025</h2>
+  <ul class="posts">
+    <li><time datetime="2025-11-25">Nov 25</time> <a href="/blogs/posts/stack_overflow.html">The Stack Buffer Overflow</a></li>
+  </ul>
+
+  <h2 class="year">2024</h2>
+  <ul class="posts">
+    <li><time datetime="2024-12-20">Dec 20</time> <a href="/blogs/posts/setup.html">Things I Use</a></li>
+    <li><time datetime="2024-10-19">Oct 19</time> <a href="/blogs/posts/nice.html">Do Something Nice</a></li>
+  </ul>
+
+  <h2 class="year">2023</h2>
+  <ul class="posts">
+    <li><time datetime="2023-05-10">May 10</time> <a href="/blogs/posts/cidr.html">Subnetting and CIDR</a></li>
+  </ul>
+
   <footer>
-    <div>alberta, ca</div>
-    <div><a href="mailto:tifelabs@gmail.com">tifelabs@gmail.com</a></div>
-    <div><a href="https://github.com/tifelabs" target="_blank" rel="noopener">github</a></div>
+    alberta, ca<br>
+    <a href="mailto:tifelabs@gmail.com">tifelabs@gmail.com</a><br>
+    <a href="https://github.com/tifelabs" rel="noopener">github</a>
   </footer>
-</main>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-W3CM55WK3Y"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-W3CM55WK3Y')</script>
+
 </body>
 </html>
