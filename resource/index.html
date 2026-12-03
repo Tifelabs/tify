@@ -1,84 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Tifelabs — Resources">
-<title>Resources - Tifelabs</title>
-<link rel="icon" href="../assets/images/baby.png">
-<style>
-:root{--bg:#f2ede4;--ink:#1c1917;--muted:#9c9589;--accent:#2d6a4f;--rule:#e0ddd7;--serif:Constantia,'Lucida Bright',Lucidabright,'Lucida Serif',Lucida,'DejaVu Serif','Bitstream Vera Serif','Liberation Serif',Georgia,serif;--mono:ui-monospace,'SF Mono','Cascadia Code','Roboto Mono',Menlo,Consolas,monospace}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font:300 14px/1.6 var(--serif);color:var(--ink);background:var(--bg);max-width:650px;margin:0 auto;padding:80px 24px 96px;opacity:0;animation:fadein .5s ease forwards}
-@keyframes fadein{to{opacity:1}}
-nav{margin-bottom:80px;display:flex;gap:32px}
-nav a{font:300 12px/1 var(--mono);color:var(--accent);text-decoration:none;letter-spacing:.03em;transition:color .15s}
-nav a.active,nav a:hover{color:var(--ink)}
-.subtitle{font:400 15px/1 var(--serif);margin-bottom:48px}
-.intro{font:300 italic 13px/1.6 var(--serif);color:var(--muted);margin-bottom:48px}
-section{margin-bottom:44px}
-h2{font:400 10px/1 var(--mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
-.link-item{display:grid;grid-template-columns:auto 1fr;gap:8px;margin-bottom:12px;align-items:baseline;content-visibility:auto;contain-intrinsic-size:auto 24px}
-a{color:var(--accent);text-decoration-color:rgba(45,106,79,.3);text-underline-offset:2px;transition:text-decoration-color .18s}
-.link-item a{font:400 13.5px/1 var(--serif)}
-.link-item a:hover{text-decoration-color:var(--accent)}
-.link-item span{font:300 italic 12.5px/1.4 var(--serif);color:var(--muted)}
-footer{font:12px/2 ui-monospace,Menlo,monospace;color:var(--accent);margin-top:64px}
-footer a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--rule)}
-@media(max-width:650px){
-body{padding:60px 20px 72px}
-nav{margin-bottom:56px;gap:24px}
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A curated list of links worth reading.">
+  <title>Resources - Tifelabs</title>
+  <link rel="icon" href="/assets/images/baby.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script src="/js/theme.js"></script>
 </head>
+
 <body>
-<div class="subtitle">Resources</div>
-<nav>
-  <a href="../index.html">&#955;</a>
-  <a href="../blogs/">Writing</a>
-  <a href="../photography/">Photography</a>
-  <a href="../resource/" class="active">Resources</a>
-</nav>
-<main>
-  <p class="intro">A curated list of links I find interesting 100% worth reading.</p>
 
-  <section>
-    <h2>Writings &amp; Videos</h2>
-    <div class="link-item"><a href="https://youtu.be/KdIhq1tb8Co?si=4IBqBMR2hsBcu8JO" target="_blank" rel="noopener">André Rieu, Maastricht 2023</a><span>Emma kok Sings Voilà</span></div>
-    <div class="link-item"><a href="https://youtu.be/spUNpyF58BY?si=ELTQSXQfgUjy0RmD" target="_blank" rel="noopener">3Blue 1Brown</a><span>Fourier Transform</span></div>
-    <div class="link-item"><a href="https://phrack.org/" target="_blank" rel="noopener">Phrack</a><span>Hackers Magazine</span></div>
-    <div class="link-item"><a href="https://unixdigest.com/tutorials/pointers-in-c.html" target="_blank" rel="noopener">Unix Digest</a><span>Pointers In C</span></div>
-    <div class="link-item"><a href="https://youtu.be/3hYSnyVLmGE?si=ehnvnGre9zZF53fv" target="_blank" rel="noopener">Real Engineering</a><span>The Insane Engineering of the SR-71 Blackbird</span></div>
-    <div class="link-item"><a href="https://serenityos.org/happy/1st/" target="_blank" rel="noopener">Serenity OS</a><span>SerenityOS: From zero to HTML in a year</span></div>
-    <div class="link-item"><a href="https://gwern.net/death-note-anonymity" target="_blank" rel="noopener">Death Note</a><span>Death Note: L, Anonymity &amp; Eluding Entropy</span></div>
-  </section>
+  <nav>
+    <a href="/">&lambda;</a>
+    <a href="/blogs/">Writing</a>
+    <a href="/photography/">Photography</a>
+    <a href="/resource/" aria-current="page">Resources</a>
+  </nav>
 
-  <section>
+  <main>
+    <h1>Resources</h1>
+    <p>A curated list of links I find interesting and 100% worth reading.</p>
+
+    <h2>Writings and videos</h2>
+    <ul class="links">
+      <li><a href="https://youtu.be/KdIhq1tb8Co" rel="noopener">André Rieu, Maastricht 2023</a><span>Emma Kok sings Voilà</span></li>
+      <li><a href="https://youtu.be/spUNpyF58BY" rel="noopener">3Blue1Brown</a><span>The Fourier transform</span></li>
+      <li><a href="https://phrack.org/" rel="noopener">Phrack</a><span>Hackers magazine</span></li>
+      <li><a href="https://unixdigest.com/tutorials/pointers-in-c.html" rel="noopener">Unix Digest</a><span>Pointers in C</span></li>
+      <li><a href="https://youtu.be/3hYSnyVLmGE" rel="noopener">Real Engineering</a><span>The insane engineering of the SR-71 Blackbird</span></li>
+      <li><a href="https://serenityos.org/happy/1st/" rel="noopener">SerenityOS</a><span>From zero to HTML in a year</span></li>
+      <li><a href="https://gwern.net/death-note-anonymity" rel="noopener">Death Note</a><span>L, anonymity and eluding entropy</span></li>
+    </ul>
+
     <h2>Programming</h2>
-    <div class="link-item"><a href="https://rosettacode.org/wiki/Rosetta_Code" target="_blank" rel="noopener">Rosetta Code</a><span>A  programming chrestomathy site to learn bunch of stuffs</span></div>
-    <div class="link-item"><a href="https://craftinginterpreters.com/" target="_blank" rel="noopener">Shaders</a><span>A website to learn about Shaders</span></div>
-    <div class="link-item"><a href="https://craftinginterpreters.com/" target="_blank" rel="noopener">Crafting Interpreters</a><span>A handbook for making programming languages</span></div>
-  </section>
+    <ul class="links">
+      <li><a href="https://rosettacode.org/wiki/Rosetta_Code" rel="noopener">Rosetta Code</a><span>A programming chrestomathy site: the same tasks solved in many languages</span></li>
+      <li><a href="https://thebookofshaders.com/" rel="noopener">The Book of Shaders</a><span>A website to learn about shaders</span></li>
+      <li><a href="https://craftinginterpreters.com/" rel="noopener">Crafting Interpreters</a><span>A handbook for making programming languages</span></li>
+    </ul>
 
-  <section>
     <h2>Systems</h2>
-    <div class="link-item"><a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank" rel="noopener">Operating Systems: Three Easy Pieces</a><span>Free online operating systems book</span></div>
-    <div class="link-item"><a href="https://beej.us/guide/bgnet/" target="_blank" rel="noopener">Beej's Guide to Network Programming</a><span>Socket programming guide using Internet sockets</span></div>
-  </section>
+    <ul class="links">
+      <li><a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" rel="noopener">Operating Systems: Three Easy Pieces</a><span>Free online operating systems book</span></li>
+      <li><a href="https://beej.us/guide/bgnet/" rel="noopener">Beej's Guide to Network Programming</a><span>Socket programming guide using Internet sockets</span></li>
+    </ul>
 
-  <section>
-    <h2>Personal Websites</h2>
-    <div class="link-item"><a href="https://near.blog/" target="_blank" rel="noopener">Near</a><span>A great website with great blogs</span></div>
-    <div class="link-item"><a href="https://fabiensanglard.net/" target="_blank" rel="noopener">Fabien</a><span>Great website with computer graphics, low-level, and computer systems info</span></div>
-  </section>
+    <h2>Personal websites</h2>
+    <ul class="links">
+      <li><a href="https://near.blog/" rel="noopener">Near</a><span>A great website with great blogs</span></li>
+      <li><a href="https://fabiensanglard.net/" rel="noopener">Fabien</a><span>Computer graphics, low-level, and computer systems</span></li>
+    </ul>
+
+  </main>
 
   <footer>
-    <div>alberta, ca</div>
-    <div><a href="mailto:tifelabs@gmail.com">tifelabs@gmail.com</a></div>
-    <div><a href="https://github.com/tifelabs" target="_blank" rel="noopener">github</a></div>
+    alberta, ca<br>
+    <a href="mailto:tifelabs@gmail.com">tifelabs@gmail.com</a><br>
+    <a href="https://github.com/tifelabs" rel="noopener">github</a>
   </footer>
-</main>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-W3CM55WK3Y"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-W3CM55WK3Y')</script>
+
 </body>
 </html>
